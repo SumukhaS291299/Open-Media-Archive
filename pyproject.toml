@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "compressvideo"
+version = "0.1.0"
+description = "Batch compress videos and GIFs using NVIDIA HEVC NVENC"
+readme = "README.md"
+authors = [
+    { name = "Sumukha S", email = "66332035+SumukhaS291299@users.noreply.github.com" },
+]
+requires-python = ">=3.13"
+dependencies = [
+    "rich>=15.0.0",
+    "typer>=0.29.5",
+]
+[project.scripts]
+compressvideo = "compressvideo.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
